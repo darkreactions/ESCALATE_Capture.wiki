@@ -2,10 +2,15 @@ Input Validation
 * Variable assertions for types indicated in input form (ensure vales of the correct type)
 * Variable inspection for ranges and thresh holds.
 * Variable structure enforcement --> ensure structure is as expected
+* exp1 (or 2,3,etc) exp1_vols should have the same number of lists
+
 Specific Input Constrain Notes (combinations of inputs that should flag errors)
 * ExpWorkflowVer = 3 should only be used with LBL
 * ExpWorkflowVer = 3 should not have wellcount > 24
-* ExpWorkflowVer requires exp*_split defined
+* ExpWorkflowVer = 3requires exp*_split defined
+* ExpWorkflowVer = 3 should not use more than 1 experiment
+* ExpWorkflowVer = 3 Split must be same reagent as final specified portion in exp1 (2,3, ect)
+
 
 Module Tests
 
