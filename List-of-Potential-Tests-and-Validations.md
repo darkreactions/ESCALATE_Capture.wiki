@@ -11,6 +11,11 @@ Specific Input Constrain Notes (combinations of inputs that should flag errors)
 * ExpWorkflowVer = 3 should not use more than 1 experiment
 * ExpWorkflowVer = 3 Split must be same reagent as final specified portion in exp1 (2,3, ect)
 
+Capture_report Dataframe validation
+* Only one value in each _InChi_Key String
+* Report code returns dataframe with desired headers (schema is needed here)
+* Contents of JSON including 
+
 
 Module Tests
 
