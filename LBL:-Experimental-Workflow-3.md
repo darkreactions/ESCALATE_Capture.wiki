@@ -26,3 +26,6 @@ The plate is transferred into a flammable cabinet and kept still for 16 hours fo
 Experiment workup: 
 After 16 hours, the teflon seal and lid are removed and vials from alpha sites are taken out.
 The vials are transferred to image station for side and top images.
+
+
+https://docs.google.com/document/d/19CTUNiA4TAH00L8c_iEx5zE0k9pVH11p/edit
