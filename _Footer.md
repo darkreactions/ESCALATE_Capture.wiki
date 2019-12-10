@@ -1,1 +1,1 @@
-Try typing "Dev" or "Users" to narrow the scope of this wiki. 
+Try typing "Dev" or "Users" into the pages search to the right to narrow the scope of this wiki. 
