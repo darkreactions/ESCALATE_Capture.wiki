@@ -1,7 +1,7 @@
 # Summary
 The latest push has been largely focused on incorporating more flexible multi-step reaction tracking for experimental pipelines.  A necessary addition was the tracking and reporting of unique reagents prepared during the course of experiments.  Reagents (aka. compound ingredients or precursors) are combinations of chemicals (or ingredients) generated through a procedure.  The concept of "models" and "objects" have been created for the purposes of clarifying models from actual performance in the lab (objects).  
 
-![](<iframe src="https://drive.google.com/file/d/11EDIw-aioYI4PKtWWwPSb1Amg0ggJjGI/preview" width="640" height="480"></iframe>)
+![](https://drive.google.com/file/d/11EDIw-aioYI4PKtWWwPSb1Amg0ggJjGI/view?usp=sharing)
 
 In the latest version of [Escalate_report](https://github.com/darkreactions/ESCALATE_report) (v0.8.2) we have implemented the following:
 ## Objects
