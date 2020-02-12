@@ -2,7 +2,7 @@
 
 Please [review this documentation](https://docs.google.com/document/d/1CoOJh-IdOfRriIqrLH6XYqPd2h_IxaEl0GibYUHdb2Q/edit#) before trying to add new features.
  
-New features should be added to the ongoing [type_command.csv](https://github.com/darkreactions/ESCALATE_report/tree/master/expworkup) table on report.
+New features should be added to the ongoing [type_command.csv](https://github.com/darkreactions/ESCALATE_report/blob/master/expworkup/type_command.csv) table on report.
 
 The instructions for new features and ongoing development are summarized here:
 
