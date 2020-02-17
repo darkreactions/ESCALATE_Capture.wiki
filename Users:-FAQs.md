@@ -14,6 +14,10 @@
    3. Inspect the files in the run (especially preparation interface or expdataentry google sheets)
    4. Rerun report after making any necessary fixes to the run (often missing information, quotes in the notes section, unresolved unicode characters, etc)
    5. Repeat as needed or contact ipendleton .at. haverford.edu for additional assistance
+3. I received an error message (long string of code)
+   1. Check the log file associated with your run.  Identify what folder was last targeted
+   2. Visually inspect the folder.  Make sure that there are no duplicate file names with different file types
+   3. Inspect the contents of each file.  Make sure there are no strange symbols or blank entries.
 ## FAQs for Windows Users
 1. I am using windows and.... <insert question>
    1. **Solution:** Probably get a [better operating system](https://ubuntu.com/), install a [virtual machine](https://www.virtualbox.org/manual/ch01.html), or learn about [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
