@@ -1,12 +1,11 @@
 # Capture
 # General FAQs
-1.  I received a python error and I don't know what it is
-    1. **Solution 1:** Download a [fresh template](https://github.com/darkreactions/ESCALATE_Capture) from the capture repo and re-enter the run information
-    2. **Solution 1:** Redownload the code base from the master branch
-    3. 
+1. **I received a python error and I don't know what it is**
+   1. Download a [fresh template](https://github.com/darkreactions/ESCALATE_Capture) from the capture repo and re-enter the run information
+   2. Redownload the code base from the master branch
 # Report
 ## General FAQs
-1.** I received the following error: "The service is currently unavailable"**
+1. **I received the following error: "The service is currently unavailable"**
    1. **Solution:** Wait a couple seconds and then run again
 2. **An error message appeared during "Building Folders" section of the report generation**
    1. Check the log file <yourfoldername_LogFile.log> and locate the offending run
