@@ -6,19 +6,19 @@
     3. 
 # Report
 ## General FAQs
-1. I received the following error: "The service is currently unavailable"
+1.** I received the following error: "The service is currently unavailable"**
    1. **Solution:** Wait a couple seconds and then run again
-2. An error message appeared during "Building Folders" section of the report generation
+2. **An error message appeared during "Building Folders" section of the report generation**
    1. Check the log file <yourfoldername_LogFile.log> and locate the offending run
    2. Navigate to the offending folder in the targeted data repository (e.g. 4-Data-Iodides)
    3. Inspect the files in the run (especially preparation interface or expdataentry google sheets)
    4. Rerun report after making any necessary fixes to the run (often missing information, quotes in the notes section, unresolved unicode characters, etc)
    5. Repeat as needed or contact ipendleton .at. haverford.edu for additional assistance
-3. I received an error message (long string of code)
+3. **I received an error message (long string of code)**
    1. Check the log file associated with your run.  Identify what folder was last targeted
    2. Visually inspect the folder.  Make sure that there are no duplicate file names with different file types
    3. Inspect the contents of each file.  Make sure there are no strange symbols or blank entries.
-4. I am concerned about the sampling of a particular run, what do I do?
+4. **I am concerned about the sampling of a particular run, what do I do?**
    1. Try repeating the generation of the run by executing python runme.py <myfile> again
    2. Try changing the order of the reagents in the Experiment 1 Reagents
    3. Manually specify the wells to ensure that the desired spread of volumes is obtained
