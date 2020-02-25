@@ -4,7 +4,7 @@
    1. Download a [fresh template](https://github.com/darkreactions/ESCALATE_Capture) from the capture repo and re-enter the run information
    2. Redownload the code base from the master branch
 2. **I am concerned about the sampling of a particular run, what do I do?**
-   1. Try repeating the generation of the run by executing python runme.py <myfile> again
+   1. Try repeating the generation of the run by executing `python runme.py <myfile>`
    2. Try changing the order of the reagents in the Experiment 1 Reagents
    3. Manually specify the wells to ensure that the desired spread of volumes is obtained
 # Report
