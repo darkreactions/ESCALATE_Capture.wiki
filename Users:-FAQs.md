@@ -18,6 +18,10 @@
    1. Check the log file associated with your run.  Identify what folder was last targeted
    2. Visually inspect the folder.  Make sure that there are no duplicate file names with different file types
    3. Inspect the contents of each file.  Make sure there are no strange symbols or blank entries.
+4. I am concerned about the sampling of a particular run, what do I do?
+   1. Try repeating the generation of the run by executing python runme.py <myfile> again
+   2. Try changing the order of the reagents in the Experiment 1 Reagents
+   3. Manually specify the wells to ensure that the desired spread of volumes is obtained
 ## FAQs for Windows Users
 1. I am using windows and.... <insert question>
    1. **Solution:** Probably get a [better operating system](https://ubuntu.com/), install a [virtual machine](https://www.virtualbox.org/manual/ch01.html), or learn about [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
