@@ -1,8 +1,8 @@
-[Ongoing Feature Discussion](https://docs.google.com/document/d/1CoOJh-IdOfRriIqrLH6XYqPd2h_IxaEl0GibYUHdb2Q/edit#)
+[Ongoing Physicochemical Feature Discussion](https://docs.google.com/document/d/1CoOJh-IdOfRriIqrLH6XYqPd2h_IxaEl0GibYUHdb2Q/edit#)
 
-Please [review this documentation](https://docs.google.com/document/d/1CoOJh-IdOfRriIqrLH6XYqPd2h_IxaEl0GibYUHdb2Q/edit#) before trying to add new features.
- 
-New features should be added to the ongoing [type_command.csv](https://github.com/darkreactions/ESCALATE_report/blob/master/expworkup/type_command.csv) table on report.
+Please [review this documentation](https://docs.google.com/document/d/1CoOJh-IdOfRriIqrLH6XYqPd2h_IxaEl0GibYUHdb2Q/edit#) before trying to add new physicochemical features (_feats_*).
+  
+New physicochemical features should be added to the ongoing [type_command.csv](https://github.com/darkreactions/ESCALATE_report/blob/master/expworkup/type_command.csv) table on report.
 
 The instructions for new features and ongoing development are summarized here:
 
@@ -21,3 +21,4 @@ Once Complete
 * Move issue from “Ongoing development” to “Completed Development Log”
 
 ![](https://www.dropbox.com/s/vcyf8lvz67tb4hu/EarlyFeatureReportDev.jpg?raw=1)
+
