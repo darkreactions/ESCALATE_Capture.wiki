@@ -22,7 +22,7 @@
    1. Check the log file associated with your run.  Identify what folder was last targeted
    2. Visually inspect the folder.  Make sure that there are no duplicate file names with different file types
    3. Inspect the contents of each file.  Make sure there are no strange symbols or blank entries.
-4. I am not seeing the expected headers in the final dataframe
+4. **I am not seeing the expected headers in the final dataframe**
    1. Ensure that the correct strings are present to translate in dataset_rename.json
    2. Check that the expworkup/type_command.csv table has the desired shortnames
    3. Chemaxon is terribly inconsistent with names and deliveries. Some functions export multiple headers.  The default set has been vetted.  Ensure that additional functions are delivering the expected results!  You can see more information in the CXCALC_LOG.txt files (./<myrun folder>/logging/CXCALC_LOG.txt).  Compare expected in the type_command.csv file with the generated features.
