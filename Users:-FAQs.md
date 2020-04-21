@@ -1,8 +1,9 @@
 # Capture
 # General FAQs
 1. **I received a python error and I don't know what it is**
-   1. Download a [fresh template](https://github.com/darkreactions/ESCALATE_Capture) from the capture repo and re-enter the run information
+   1. Download a [fresh template from the ESCALATE_capture](https://github.com/darkreactions/ESCALATE_Capture)  and re-enter the run information
    2. Redownload the code base from the master branch
+   3. Finally, reach out to a developer for help!
 2. **I am concerned about the sampling of a particular run, what do I do?**
    1. Try repeating the generation of the run by executing `python runme.py <myfile>`
    2. Try changing the order of the reagents in the Experiment 1 Reagents
@@ -10,7 +11,7 @@
 # Report
 ## General FAQs
 1. **I received the following error: "The service is currently unavailable"**
-   1. **Solution:** Wait a couple seconds and then run again
+   1. **Solution:** Wait a couple seconds and then run the script again (up-key followed by enter in most terminals)
 2. **An error message appeared during "Building Folders" section of the report generation**
    1. Check the log file <yourfoldername_LogFile.log> and locate the offending run
    2. Navigate to the offending folder in the targeted data repository (e.g. 4-Data-Iodides)
@@ -21,6 +22,10 @@
    1. Check the log file associated with your run.  Identify what folder was last targeted
    2. Visually inspect the folder.  Make sure that there are no duplicate file names with different file types
    3. Inspect the contents of each file.  Make sure there are no strange symbols or blank entries.
+4. I am not seeing the expected headers in the final dataframe
+   1. Ensure that the correct strings are present to translate in dataset_rename.json
+   2. Check that the expworkup/type_command.csv table has the desired shortnames
+   3. Chemaxon is terribly inconsistent with names and deliveries. Some functions export multiple headers.  The default set has been vetted.  Ensure that additional functions are delivering the expected results!  You can see more information in the cxcalclog files (./<myrun folder>/loggging/cxcalc_log.txt).  Compare expected in the type_command.csv file with the generated features.
 ## FAQs for Windows Users
 1. I am using windows and.... <insert question>
    1. **Solution:** Try a  [different operating system](https://ubuntu.com/), install a [virtual machine](https://www.virtualbox.org/manual/ch01.html), or learn about [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
