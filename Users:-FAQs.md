@@ -25,7 +25,7 @@
 4. I am not seeing the expected headers in the final dataframe
    1. Ensure that the correct strings are present to translate in dataset_rename.json
    2. Check that the expworkup/type_command.csv table has the desired shortnames
-   3. Chemaxon is terribly inconsistent with names and deliveries. Some functions export multiple headers.  The default set has been vetted.  Ensure that additional functions are delivering the expected results!  You can see more information in the cxcalclog files (./<myrun folder>/loggging/cxcalc_log.txt).  Compare expected in the type_command.csv file with the generated features.
+   3. Chemaxon is terribly inconsistent with names and deliveries. Some functions export multiple headers.  The default set has been vetted.  Ensure that additional functions are delivering the expected results!  You can see more information in the CXCALC_LOG.txt files (./<myrun folder>/logging/CXCALC_LOG.txt).  Compare expected in the type_command.csv file with the generated features.
 ## FAQs for Windows Users
 1. I am using windows and.... <insert question>
    1. **Solution:** Try a  [different operating system](https://ubuntu.com/), install a [virtual machine](https://www.virtualbox.org/manual/ch01.html), or learn about [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
