@@ -5,12 +5,31 @@ Important intersections with the code occur at devconfig.py, interfaces, google 
 **Changes to inventories, folders, devconfig, code, etc should be validated using pytest!**
 
 ## Initial Lab Configuration (capture):
-1. Create a google api access keys (creds keys)
-2. Create a google drive directory architecture (place to store things)
-![](https://www.dropbox.com/s/l3qhlar35ig5z8j/FolderExamples.png?raw=1)
+1. Create a google api access keys using [google developer console](https://console.developers.google.com)
+<p align="center">
+  <img width="600" height="375" src="https://www.dropbox.com/s/jlgdwm9tyy8wmig/SetupClientSecrets.png?raw=1">
+</p>
 
-3. Set permissions on folders appropriate for the labs needs
-3. Update the `devconfig.py` with the new lab folder locations
+<p align="center">
+  <img width="600" height="375" src="https://www.dropbox.com/s/8fqb49zb8j4bqop/SetupCreds.png?raw=1">
+</p>
+
+2. Create a google drive directory architecture (place to store things)
+<p align="center">
+  <img width="600" height="375" src="https://www.dropbox.com/s/l3qhlar35ig5z8j/FolderExamples.png?raw=1">
+</p>
+
+3. Set permissions on folders appropriate for the labs needs - this includes giving access to the api keys from step 1 above
+
+4. Create the following:
+
+    - [template chemical inventory](https://drive.google.com/open?id=1doZktvqGj8Tfzt6dFl7iiOMkGdfiFKtmuHNA21rewzY) (headers are vital here! - place in 0-Inventory) 
+
+    - capture interfaces - these are recommended to go in a 'Templates' folder inside of 1-Dev or 0-Inventory folder UID will be used in devconfig [default examples](https://drive.google.com/open?id=1pXuPt3BStuDrrn2i8dzU9CTP3wI-2TsY)
+
+5. Update the `devconfig.py` with the new lab folder locations, UIDs can be found at the end of the folder web addresses. 
+
+6. Test the configuration.  Once working, submit a merge request to have the `devconfig.py` updated!
 
 ## Capture
 1. Create an example run submission template (language matching what the user needs)
