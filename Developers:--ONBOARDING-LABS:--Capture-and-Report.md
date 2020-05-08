@@ -4,7 +4,7 @@ Important intersections with the code occur at devconfig.py, interfaces, google 
 
 **Changes to inventories, folders, devconfig, code, etc should be validated using pytest!**
 
-## Initial Lab Configuration (capture):
+## General Initial Lab Configuration:
 1. Create a google api access keys using [google developer console](https://console.developers.google.com)
 <p align="center">
   <img width="600" height="375" src="https://www.dropbox.com/s/jlgdwm9tyy8wmig/SetupClientSecrets.png?raw=1">
