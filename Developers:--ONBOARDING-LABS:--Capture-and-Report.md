@@ -11,12 +11,12 @@ Important intersections with the code occur at devconfig.py, interfaces, google 
 </p>
 
 <p align="center">
-  <img width="600" height="375" src="https://www.dropbox.com/s/8fqb49zb8j4bqop/SetupCreds.png?raw=1">
+  <img width="500" height="375" src="https://www.dropbox.com/s/8fqb49zb8j4bqop/SetupCreds.png?raw=1">
 </p>
 
 2. Create a google drive directory architecture (place to store things)
 <p align="center">
-  <img width="600" height="375" src="https://www.dropbox.com/s/l3qhlar35ig5z8j/FolderExamples.png?raw=1">
+  <img width="125" height="175" src="https://www.dropbox.com/s/l3qhlar35ig5z8j/FolderExamples.png?raw=1">
 </p>
 
 3. Set permissions on folders appropriate for the labs needs - this includes giving access to the api keys from step 1 above
