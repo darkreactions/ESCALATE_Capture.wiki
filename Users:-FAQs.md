@@ -27,7 +27,7 @@
    1. Ensure that the correct strings are present to translate in dataset_rename.json
    2. Check that the expworkup/type_command.csv table has the desired shortnames
    3. Chemaxon is terribly inconsistent with names and deliveries. Some functions export multiple headers.  The default set has been vetted.  Ensure that additional functions are delivering the expected results!  You can see more information in the CXCALC_LOG.txt files (./<myrun folder>/logging/CXCALC_LOG.txt).  Compare expected in the type_command.csv file with the generated features.
-1. I received a 'All files failed to validate' message.
+1. **I received a 'Files failed to validate' message.**
    1. This error is OK.  This means that some data did not meet a more rigorous quality check.  The exact validation infractions can be be found in the logfile of the run (<myrun folder>/logging/REPORT_LOG.txt) by searching for "tests.validation.validation".  The error message is a [python cerberus](https://docs.python-cerberus.org/en/stable/index.html#) schema validation.  
    2. This cannot be disabled (except by commenting out validation code), but adding the correct validation to ./tests/validation/schemas.py can resolve the issue. Please contact a developer if you would like to know more.
 ## FAQs for Windows Users
