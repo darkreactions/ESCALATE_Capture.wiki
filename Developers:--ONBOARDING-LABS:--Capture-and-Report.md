@@ -33,6 +33,8 @@ Important intersections with the code occur at devconfig.py, interfaces, google 
 
 ## Capture
 1. Create an example run submission template (language matching what the user needs)
+1. New labs should ALWAYS be based on HC/LBL template, MIT has special conditions in the code
+   - See expworkup.createjson.parse_exp_volumes function to generalize
 2. Test the run generation in the 1-Dev folder
 3. Move to the 4-Data folder
 
