@@ -41,7 +41,7 @@ Important intersections with the code occur at devconfig.py, interfaces, google 
 ## Report
 1. Options to update naming schemes in `dataset_rename.json`, toggle on --raw 1 to see what columns are generated, adjust naming here
 2. Options for feature generation in `type_command.csv`.  This is tricky, change one thing at a time until you figure out how it works.  A 'failure' is when the column headers don't auto rename.  Be sure to enable `--raw 1` when developing to see columns that aren't fitting the `_feat_` header namespaces.
-3. Ensure validation to avoid: 'Files failed to validate' message.
+3. Ensure validation.  This will avoid the message: 'Files failed to validate'.
    - This error is OK. This means that some data did not meet a more rigorous quality check. The exact validation infractions can be be found in the logfile of the run (`/logging/REPORT_LOG.txt`) by searching for "tests.validation.validation". The error message is a python cerberus schema validation.
    - This cannot be disabled (except by commenting out validation code), but adding the correct validation to `./tests/validation/schemas.py` can resolve the issue. Please see included examples for more information.
 
