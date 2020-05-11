@@ -27,6 +27,9 @@
    1. Ensure that the correct strings are present to translate in dataset_rename.json
    2. Check that the expworkup/type_command.csv table has the desired shortnames
    3. Chemaxon is terribly inconsistent with names and deliveries. Some functions export multiple headers.  The default set has been vetted.  Ensure that additional functions are delivering the expected results!  You can see more information in the CXCALC_LOG.txt files (./<myrun folder>/logging/CXCALC_LOG.txt).  Compare expected in the type_command.csv file with the generated features.
+1. I received a 'Observation interface were not successfully validated. Please check log.' message.
+   1. This error is simply a notification that some data did not meet the expected standard.  The exact infractions can be be found in the logfile of the run (<myrun folder>/logging/REPORT_LOG.txt) by searching for "tests.validation.validation".  The error message is a [python cerberus](https://docs.python-cerberus.org/en/stable/index.html#) schema validation.  
+   2. This cannot be disabled (except by commenting out validation code), but adding the correct validation to ./tests/validation/schemas.py can resolve the issue. Please contact a developer if you would like to know more.
 ## FAQs for Windows Users
 1. I am using windows and.... <insert question>
    1. **Solution:** Try a  [different operating system](https://ubuntu.com/), install a [virtual machine](https://www.virtualbox.org/manual/ch01.html), or learn about [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
