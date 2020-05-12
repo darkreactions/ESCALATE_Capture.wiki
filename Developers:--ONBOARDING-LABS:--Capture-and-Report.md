@@ -62,5 +62,6 @@ There are rudimentary validation processes in place using 'pytest'.  Running pyt
 
     `python runme.py dev -d dev --raw 1 --debug 1`
 
+Schemas in `ESCALATE_report/tests/validation/` can be updated to update some of the inline validation.  A document describing general ESCALATE data structures [can be found here](https://github.com/darkreactions/ESCALATE_Capture/blob/master/capture/DataStructures_README.md)
 
 Adding support for new lab is still a cumbersome process. There are a few places where the notation remains unclear and where the devconfig appears to be redundant.  Please feel free to create and issue to resolve this problem.
