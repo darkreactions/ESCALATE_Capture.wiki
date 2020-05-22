@@ -14,6 +14,7 @@ Important intersections with the code occur at devconfig.py, interfaces, google 
   <img width="500" height="375" src="https://www.dropbox.com/s/8fqb49zb8j4bqop/SetupCreds.png?raw=1">
 </p>
 
+## Specifics for setting up a new lab
 2. Create a google drive directory architecture (place to store things)
 <p align="center">
   <img width="125" height="175" src="https://www.dropbox.com/s/l3qhlar35ig5z8j/FolderExamples.png?raw=1">
