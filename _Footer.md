@@ -1,1 +1,1 @@
-Try typing "Dev", "Users", "Report", or "Capture" into the pages search to the right to narrow the scope of this wiki. 
+Try typing "Report", or "Capture" into the pages search to the right to narrow the scope of this wiki. 

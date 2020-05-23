@@ -2,7 +2,7 @@
 
 Please [review this documentation](https://docs.google.com/document/d/1CoOJh-IdOfRriIqrLH6XYqPd2h_IxaEl0GibYUHdb2Q/edit#) before trying to add new physicochemical features (_feats_*).
   
-New physicochemical features should be added to the ongoing [type_command.csv](https://github.com/darkreactions/ESCALATE_report/blob/master/expworkup/type_command.csv) table on report.
+New physicochemical features should be added to the ongoing [type_command.csv](https://github.com/darkreactions/ESCALATE_report/blob/master/expworkup/type_command.csv) table on report and through calc_command.py.  [User level modifications to these files are described in the user documentation.](https://docs.google.com/document/d/1RQJvAlDVIfu19Tea23dLUSymLabGfwJtDnZwANtU05s/edit#bookmark=id.1shd7vj8nkv8)
 
 The instructions for new features and ongoing development are summarized here:
 
