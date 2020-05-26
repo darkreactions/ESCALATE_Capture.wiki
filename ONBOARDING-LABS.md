@@ -1,5 +1,7 @@
 Important intersections with the code occur at devconfig.py, interfaces, google drive  This page aims to provide a step-by-step on how to 'escalate' a new lab using V2.
 
+Last updated on May 26th, 2020.  Capture V2.60
+
 **It is vital that old experiments can still be handled regardless of changes to the code.**
 
 **Changes to inventories, folders, devconfig, code, etc should be validated using pytest!**
