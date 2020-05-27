@@ -67,4 +67,6 @@ There are rudimentary validation processes in place using 'pytest'.  Running pyt
 
 Schemas in `ESCALATE_report/tests/validation/` can be updated to update some of the inline validation.  A document describing general ESCALATE data structures [can be found here](https://github.com/darkreactions/ESCALATE_Capture/blob/master/capture/DataStructures_README.md)
 
+Be sure to add any new functionality which should be tested to the [dev dataset](https://drive.google.com/drive/u/1/folders/1ja-IJ-vqcCd6N5iy5qPs4fIuwj5GJXmD).  Existing notes are available on [Using-Development-Environment](https://github.com/darkreactions/ESCALATE_Capture/wiki/Using-Development-Environment) (i.e., making sure that both capture and report continue to support older data and new data).
+
 Adding support for new lab is still a cumbersome process. There are a few places where the notation remains unclear and where the devconfig appears to be redundant.  Please feel free to create and issue to resolve this problem.
