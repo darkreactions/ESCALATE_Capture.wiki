@@ -1,5 +1,9 @@
 Page is outdated / Marked outdated on May 22, 2020
 
+Some associated (also outdated) documentation [can be found in the DataStructures_README.md](https://github.com/darkreactions/ESCALATE_Capture/blob/master/capture/DataStructures_README.md)
+
+This covers some of the basic discussions which revolved around variables, actions, and general capture ideas back in July 2019.  Many of these plans will be updated or have evolved for ESCALATE v3.
+
 Input Validation
 * Variable assertions for types indicated in input form (ensure vales of the correct type)
 * Variable inspection for ranges and thresh holds.
@@ -19,7 +23,7 @@ Capture_report Dataframe validation
 * Contents of JSON including 
 
 
-Module Tests
+Suggested System Tests
+* Stateset can be generated for experiment 1 using any combination of reagents.  This would be test that requires as much time to run as single execution, but values should remain the same if the inputs are the same. The ground truth can be generated once and then tested against future versions of the code.
 
-System Tests
-* Stateset can be generated for experiment 1 using any combination of reagents.  This would be test that requires a long time to run, but values should remain the same if the inputs are the same. The ground truth can be generated once and then tested against future versions of the code.
+
